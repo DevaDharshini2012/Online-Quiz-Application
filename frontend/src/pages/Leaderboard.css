@@ -1,0 +1,38 @@
+.lb-page { padding: 2rem 1rem; }
+.lb-header { margin-bottom: 2.5rem; }
+.lb-header h1 { font-size: clamp(2rem, 4vw, 3rem); }
+
+.podium {
+  display: flex; align-items: flex-end; justify-content: center;
+  gap: 0.5rem; margin-bottom: 2.5rem; height: 200px;
+}
+.podium-place {
+  display: flex; flex-direction: column; align-items: center; width: 100px;
+}
+.place-0 .pod-base { height: 80px; background: linear-gradient(180deg, #c0c0c0, #8a8a8a); }
+.place-1 .pod-base { height: 120px; background: linear-gradient(180deg, #ffd700, #b8860b); }
+.place-2 .pod-base { height: 60px; background: linear-gradient(180deg, #cd7f32, #8b4513); }
+.pod-base { width: 100%; border-radius: 8px 8px 0 0; }
+.pod-avatar {
+  width: 48px; height: 48px; border-radius: 50%;
+  background: var(--bg-card); border: 2px solid var(--border);
+  display: flex; align-items: center; justify-content: center;
+  font-weight: 700; font-size: 1.2rem; margin-bottom: 0.3rem;
+}
+.place-1 .pod-avatar { width: 60px; height: 60px; border-color: gold; }
+.pod-name { font-size: 0.85rem; font-weight: 600; text-align: center; }
+.pod-score { font-size: 0.75rem; color: var(--text-secondary); margin-bottom: 0.4rem; }
+
+.lb-list { display: flex; flex-direction: column; gap: 0.6rem; }
+.lb-row { display: flex; align-items: center; gap: 1rem; }
+.lb-row.top-3 { border-left: 3px solid var(--accent); }
+.lb-rank { font-size: 1.3rem; width: 2rem; text-align: center; }
+.lb-avatar {
+  width: 40px; height: 40px; border-radius: 50%;
+  background: var(--accent); color: white;
+  display: flex; align-items: center; justify-content: center;
+  font-weight: 700;
+}
+.lb-user { flex: 1; }
+.lb-score { display: flex; flex-direction: column; align-items: flex-end; }
+.lb-pts { font-size: 1.3rem; font-weight: 700; color: var(--accent-light); font-family: var(--font-heading); }

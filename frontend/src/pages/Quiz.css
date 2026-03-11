@@ -1,0 +1,65 @@
+.quiz-page { padding: 2rem 1rem; }
+.quiz-container { max-width: 720px; }
+
+.quiz-header {
+  display: flex; align-items: center; justify-content: space-between;
+  margin-bottom: 1rem;
+}
+.quiz-meta { display: flex; align-items: center; gap: 0.8rem; }
+.q-counter { font-weight: 600; color: var(--text-secondary); }
+
+.timer {
+  display: flex; align-items: center; justify-content: center;
+}
+.timer-ring {
+  position: relative; width: 56px; height: 56px;
+  background: conic-gradient(var(--accent) var(--pct), var(--bg-card) var(--pct));
+  border-radius: 50%; display: flex; align-items: center; justify-content: center;
+}
+.timer-ring::before {
+  content: ''; position: absolute; width: 42px; height: 42px;
+  background: var(--bg-secondary); border-radius: 50%;
+}
+.timer-ring span {
+  position: relative; z-index: 1; font-weight: 700; font-size: 1rem;
+}
+.timer.danger .timer-ring { background: conic-gradient(var(--danger) var(--pct), var(--bg-card) var(--pct)); }
+.timer.danger .timer-ring span { color: var(--danger); }
+
+.progress-bar {
+  height: 4px; background: var(--bg-card); border-radius: 4px; margin-bottom: 2rem; overflow: hidden;
+}
+.progress-fill {
+  height: 100%; background: linear-gradient(90deg, var(--accent), var(--accent-light));
+  transition: width 0.3s; border-radius: 4px;
+}
+
+.question-card { margin-bottom: 1.5rem; }
+.question-text { font-size: clamp(1.1rem, 2.5vw, 1.4rem); line-height: 1.6; margin-bottom: 1.8rem; }
+
+.options-grid { display: grid; gap: 0.75rem; }
+.option-btn {
+  display: flex; align-items: center; gap: 1rem;
+  padding: 1rem 1.2rem; border-radius: 12px;
+  background: var(--bg-secondary); border: 1px solid var(--border);
+  color: var(--text-primary); font-family: var(--font-body); font-size: 0.95rem;
+  cursor: pointer; text-align: left; transition: all 0.15s;
+}
+.option-btn:hover {
+  border-color: var(--accent-light); background: rgba(124,58,237,0.1);
+}
+.option-btn.selected {
+  border-color: var(--accent); background: rgba(124,58,237,0.15);
+  box-shadow: 0 0 0 2px var(--accent-glow);
+}
+.option-letter {
+  display: flex; align-items: center; justify-content: center;
+  width: 30px; height: 30px; border-radius: 8px; flex-shrink: 0;
+  background: var(--bg-card); border: 1px solid var(--border);
+  font-weight: 700; font-size: 0.85rem;
+}
+.option-btn.selected .option-letter {
+  background: var(--accent); border-color: var(--accent); color: white;
+}
+
+.quiz-footer { text-align: center; }
